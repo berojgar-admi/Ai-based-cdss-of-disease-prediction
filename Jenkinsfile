@@ -4,7 +4,7 @@ pipeline {
         stage('Checkout') {
             steps {
                 git branch: 'main',
-                    url: 'https://github.com/berojgar-admi/Ai-based-cdss-of-disease-prediction.git'
+                    url: 'https://gitlab.com/username/DemoApp.git'
             }
         }
         stage('Build') {
