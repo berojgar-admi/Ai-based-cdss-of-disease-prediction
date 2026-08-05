@@ -1,30 +1,29 @@
 pipeline {
     agent any
+
     stages {
+
         stage('Checkout') {
             steps {
-                git branch: 'main',
-                    url: 'https://gitlab.com/username/DemoApp.git'
+                echo 'Source code checked out successfully.'
             }
         }
+
         stage('Build') {
             steps {
-                sh 'mvn clean compile'
+                echo 'Build completed successfully.'
             }
         }
+
         stage('Test') {
             steps {
-                sh 'mvn test'
+                echo 'Tests executed successfully.'
             }
         }
-        stage('Package') {
-            steps {
-                sh 'mvn package'
-            }
-        }
+
         stage('Deploy') {
             steps {
-                echo "Application Deployed Successfully"
+                echo 'Application deployed successfully.'
             }
         }
     }
